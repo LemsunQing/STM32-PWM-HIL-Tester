@@ -1,0 +1,33 @@
+# ==========================================
+
+# Keil MDK-ARM Build/Temp Files
+
+# ==========================================
+
+MDK-ARM/RTE/ MDK-ARM/*.bak MDK-ARM/*.dep MDK-ARM/DebugConfig/ MDK-ARM/*.uvguix.* MDK-ARM/*.uvoptx MDK-ARM/Objects/ MDK-ARM/Listings/ *.scvd
+
+# ==========================================
+
+# STM32CubeMX
+
+# ==========================================
+
+*.bak .mxproject
+
+# ==========================================
+
+# Local Test Logs & Images (Prevent accidental upload)
+
+# 防止本地测试产生的数据文件和私有分析图纸被意外推送到开源仓库
+
+# ==========================================
+
+*.log *.txt *.png *.jpg *.jpeg *.csv
+
+# ==========================================
+
+# OS Generated Files
+
+# ==========================================
+
+.DS_Store Thumbs.db
